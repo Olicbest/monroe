@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monroe Works | Creative Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-halo" aria-hidden="true"></div>
+    <div class="cursor-core" aria-hidden="true"></div>
+
+    <aside class="studio-rail" aria-label="Monroe Works navigation">
+      <a class="rail-logo" href="#top" aria-label="Monroe Works home">MW</a>
+      <nav>
+        <a href="#build">Build</a>
+        <a href="#proof">Proof</a>
+        <a href="#contact">Start</a>
+      </nav>
+    </aside>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-bg" aria-hidden="true">
+          <span class="halo halo-one"></span>
+          <span class="halo halo-two"></span>
+          <span class="halo halo-three"></span>
+          <span class="film-line"></span>
+        </div>
+
+        <div class="hero-content reveal">
+          <p class="eyebrow">Creative studio</p>
+          <h1>Monroe Works</h1>
+          <p class="role-line">PostgreSQL / Backend API / QA</p>
+          <p class="hero-text">
+            A technical studio for founders and teams who need the invisible parts of their product to feel designed:
+            data models, API behavior, release confidence, and quality systems that hold up under real clients.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action magnetic" href="#contact">Start a technical brief</a>
+            <a class="secondary-action magnetic" href="#build">View studio method</a>
+          </div>
+        </div>
+
+        <div class="constellation reveal" aria-label="Animated backend architecture visual">
+          <div class="core-disc">
+            <span>PostgreSQL</span>
+            <strong>Core</strong>
+          </div>
+          <div class="connection connection-a"></div>
+          <div class="connection connection-b"></div>
+          <div class="connection connection-c"></div>
+          <article class="node node-api">
+            <small>API</small>
+            <strong>Contracts</strong>
+            <span>/v1/accounts</span>
+          </article>
+          <article class="node node-qa">
+            <small>QA</small>
+            <strong>Regression</strong>
+            <span>186 checks</span>
+          </article>
+          <article class="node node-ops">
+            <small>Ops</small>
+            <strong>Release Gate</strong>
+            <span>ready</span>
+          </article>
+          <div class="terminal-slab">
+            <p><span>monroe</span> verify --schema --api --flows</p>
+            <p><span>pass</span> no drift detected</p>
+            <p><span>ship</span> candidate locked</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="statement">
+        <p class="reveal">
+          We do not decorate broken systems. Monroe Works designs the backend layer until the front end has something
+          solid, elegant, and client-ready to stand on.
+        </p>
+      </section>
+
+      <section class="build" id="build">
+        <div class="section-label reveal">
+          <span>Studio method</span>
+          <strong>Three technical lenses</strong>
+        </div>
+        <div class="method-stack">
+          <article class="method-row reveal">
+            <span class="method-number">01</span>
+            <div>
+              <h2>Database foundations with clean pressure points.</h2>
+              <p>PostgreSQL schema design, migrations, indexing, data integrity, query review, and performance tuning for products that cannot afford mystery behavior.</p>
+            </div>
+            <b>PostgreSQL</b>
+          </article>
+          <article class="method-row reveal">
+            <span class="method-number">02</span>
+            <div>
+              <h2>API systems that make teams faster.</h2>
+              <p>REST contracts, authentication, validation, error states, observability, and integration surfaces shaped around how your product actually moves.</p>
+            </div>
+            <b>Backend API</b>
+          </article>
+          <article class="method-row reveal">
+            <span class="method-number">03</span>
+            <div>
+              <h2>QA that turns release day into a controlled scene.</h2>
+              <p>Acceptance paths, regression suites, smoke tests, edge-case maps, and launch gates that protect the experience your clients paid for.</p>
+            </div>
+            <b>QA</b>
+          </article>
+        </div>
+      </section>
+
+      <section class="proof" id="proof">
+        <div class="proof-visual reveal">
+          <div class="runway">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="proof-readout readout-one">
+            <strong>42%</strong>
+            <span>defect reduction</span>
+          </div>
+          <div class="proof-readout readout-two">
+            <strong>18ms</strong>
+            <span>query gain</span>
+          </div>
+          <div class="proof-readout readout-three">
+            <strong>3.1x</strong>
+            <span>faster validation</span>
+          </div>
+        </div>
+        <div class="proof-copy reveal">
+          <p class="eyebrow">Quality cinema</p>
+          <h2>Every critical path gets rehearsed before launch.</h2>
+          <p>
+            Monroe Works maps the fragile flows in your product and builds verification around them:
+            accounts, payments, dashboards, admin panels, reporting, integrations, and recovery paths.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Commission the studio</p>
+          <h2>Bring the backend into focus.</h2>
+          <p>Send the problem. We will shape the technical brief, identify the risks, and outline the cleanest build path.</p>
+        </div>
+        <form class="contact-form reveal">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" />
+          </label>
+          <label>
+            Work email
+            <input type="email" name="email" placeholder="you@company.com" />
+          </label>
+          <label>
+            Main need
+            <select name="focus">
+              <option>PostgreSQL architecture</option>
+              <option>Backend API build</option>
+              <option>QA automation</option>
+              <option>Technical rescue</option>
+            </select>
+          </label>
+          <button class="primary-action magnetic" type="submit">Request studio call</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
